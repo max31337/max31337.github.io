@@ -2,8 +2,6 @@
   icon: csharp.svg
 - name: .NET
   icon: dotnet.svg
-- name: JavaScript
-  icon: javascript.svg
 - name: Python
   icon: python.svg
 - name: FastAPI
@@ -16,14 +14,16 @@
   icon: typescript.svg
 - name: Express
   icon: express.svg
-- name: Apigee
-  icon: apigee.svg
-- name: Application Integration
-  icon: applicationintegration.svg
+- name: JavaScript
+  icon: javascript.svg
 - name: Google Cloud Platform (GCP)
   icon: googlecloud.svg
+- name: Apigee
+  icon: apigee.svg
 - name: Cloud Run
   icon: cloudrun.svg
+- name: Application Integration
+  icon: applicationintegration.svg
 - name: PostgreSQL
   icon: postgresql.svg
 - name: SQL Server

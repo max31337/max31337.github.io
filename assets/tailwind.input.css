@@ -139,8 +139,7 @@ img { display: block; max-width: 100%; }
 .hero::before { content: ""; position: absolute; z-index: -1; inset: 16px 0 20px; background: url("/assets/backgrounds/home-opening.svg") center / 100% 100% no-repeat; opacity: .045; pointer-events: none; }
 .hero-copy { max-width: 760px; padding-bottom: 28px; }
 .eyebrow, .section-kicker, .note-label, .project-type { margin: 0; color: var(--ink-soft); font-size: 10px; font-weight: 630; letter-spacing: .115em; line-height: 1.5; text-transform: uppercase; }
-.eyebrow { display: flex; align-items: center; gap: 10px; color: var(--ink); }
-.eyebrow-mark { width: 7px; height: 7px; border-radius: 50%; background: var(--blue); box-shadow: 0 0 0 4px color-mix(in srgb, var(--blue), transparent 89%); }
+.eyebrow { color: var(--ink); }
 .hero h1 { max-width: 780px; margin: 25px 0 22px; font-size: clamp(50px, 6.25vw, 83px); font-weight: 510; letter-spacing: -.075em; line-height: .99; }
 .hero h1 em { color: var(--ink-soft); font-style: normal; }
 .hero-summary { max-width: 520px; margin: 0; color: var(--ink-soft); font-size: clamp(15px, 1.4vw, 18px); line-height: 1.75; }

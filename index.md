@@ -23,7 +23,6 @@ description: Mark Anthony Navarro is a software engineer focused on backend syst
       <span class="note-label">Working across</span>
       <p>APIs, cloud platforms<br>and enterprise systems</p>
     </aside>
-    <div class="hero-index" aria-hidden="true"><span>01</span><span>—</span><span>Systems that connect</span></div>
   </section>
 
   <div class="section-shell">

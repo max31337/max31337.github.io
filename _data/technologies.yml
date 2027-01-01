@@ -16,6 +16,8 @@
   icon: express.svg
 - name: JavaScript
   icon: javascript.svg
+- name: Swagger
+  icon: swagger.svg
 - name: Google Cloud Platform (GCP)
   icon: googlecloud.svg
 - name: Apigee

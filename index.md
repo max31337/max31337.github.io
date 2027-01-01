@@ -51,6 +51,14 @@ description: Mark Anthony Navarro is a software engineer focused on backend syst
           <ul class="experience-focus" aria-label="Areas of focus"><li>API development</li><li>OpenAPI / Swagger</li><li>Google Cloud Platform</li><li>Apigee</li><li>Cloud Run</li><li>Application Integration</li><li>Enterprise integration</li><li>API security and lifecycle</li><li>Workflow orchestration</li><li>Event-driven architecture</li><li>Distributed systems</li><li>System interoperability</li><li>Integration reliability</li></ul>
         </div>
       </article>
+      <article class="experience-entry experience-entry-previous">
+        <div class="experience-date">Sep 2025 – Mar 2026</div>
+        <div class="experience-main">
+          <div class="experience-title-row"><h3>Software Engineer Intern</h3><span>Quezon City Government · Quezon City Public Library</span></div>
+          <p>Designed and built AIMS, a multi-branch asset and inventory management system for library assets and supplies, including request, reservation, transfer, and audit workflows.</p>
+          <ul class="experience-focus" aria-label="Internship technologies"><li>Laravel / PHP</li><li>Livewire</li><li>Alpine.js</li><li>MySQL</li><li>Role-based access</li></ul>
+        </div>
+      </article>
       <p class="experience-footnote">I keep project and technical notes in the <a href="{{ '/blog/' | relative_url }}">engineering journal <span aria-hidden="true">↗</span></a>.</p>
     </section>
 
@@ -109,13 +117,44 @@ description: Mark Anthony Navarro is a software engineer focused on backend syst
       <p class="expertise-note">A working toolkit shaped by projects and day-to-day integration work. I’m always learning where each tool fits best.</p>
     </section>
 
+    <section class="content-section credentials-section" id="credentials" aria-labelledby="credentials-title">
+      <div class="section-heading"><p class="section-kicker">05 / Certificates &amp; credentials</p><h2 id="credentials-title">Learning that supports <span>connected systems.</span></h2></div>
+      <p class="credentials-intro">Selected, verifiable training in API integration and security.</p>
+      <div class="credentials-grid">
+        <article class="credential-card">
+          <div class="credential-card-meta"><span>Google · Skill badge</span><time datetime="2026-09">Sep 2026</time></div>
+          <h3><a href="https://www.credly.com/badges/9693017c-ead5-449a-9fe9-595ee12c786a/linked_in_profile" target="_blank" rel="noopener noreferrer">Develop and Secure APIs with Apigee X</a></h3>
+          <p>API products, OAuth, service accounts, and integrations with Google Cloud services.</p>
+          <a class="credential-card-link" href="https://www.credly.com/badges/9693017c-ead5-449a-9fe9-595ee12c786a/linked_in_profile" target="_blank" rel="noopener noreferrer">View verified badge <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="credential-card">
+          <div class="credential-card-meta"><span>Google · Skill badge</span><time datetime="2026-10">Oct 2026</time></div>
+          <h3><a href="https://www.credly.com/badges/e3799278-e667-4ca8-a51d-5a046c9c85d3/linked_in_profile" target="_blank" rel="noopener noreferrer">Deploy and Manage Apigee X</a></h3>
+          <p>Apigee X architecture, Google Cloud provisioning, and API protection with Cloud Armor.</p>
+          <a class="credential-card-link" href="https://www.credly.com/badges/e3799278-e667-4ca8-a51d-5a046c9c85d3/linked_in_profile" target="_blank" rel="noopener noreferrer">View verified badge <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="credential-card">
+          <div class="credential-card-meta"><span>Cisco · Course badge</span><time datetime="2026-01">Jan 2026</time></div>
+          <h3><a href="https://www.credly.com/badges/658372ee-9f50-4f84-aa24-5d74b9ad63a3/linked_in_profile" target="_blank" rel="noopener noreferrer">Introduction to Cybersecurity</a></h3>
+          <p>Foundational security concepts, common vulnerabilities, threat detection, and defense.</p>
+          <a class="credential-card-link" href="https://www.credly.com/badges/658372ee-9f50-4f84-aa24-5d74b9ad63a3/linked_in_profile" target="_blank" rel="noopener noreferrer">View verified badge <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="credential-card">
+          <div class="credential-card-meta"><span>Cisco · Course badge</span><time datetime="2026-04">Apr 2026</time></div>
+          <h3><a href="https://www.credly.com/badges/65561812-ad85-49b3-a6d8-4ce9a9b7f4bf/linked_in_profile" target="_blank" rel="noopener noreferrer">Network Defense</a></h3>
+          <p>Network monitoring and protection, including access control, firewalls, and cloud security.</p>
+          <a class="credential-card-link" href="https://www.credly.com/badges/65561812-ad85-49b3-a6d8-4ce9a9b7f4bf/linked_in_profile" target="_blank" rel="noopener noreferrer">View verified badge <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
     <section class="content-section interests-section" id="interests" aria-labelledby="interests-title">
-      <div class="section-heading"><p class="section-kicker">05 / Engineering notebook</p><h2 id="interests-title">Questions I keep <span>coming back to.</span></h2></div>
+      <div class="section-heading"><p class="section-kicker">06 / Engineering notebook</p><h2 id="interests-title">Questions I keep <span>coming back to.</span></h2></div>
       <div class="interest-layout"><p class="interest-intro">The details that make services easier to evolve, operate, and trust.</p><ul class="interest-list"><li><span>01</span> Idempotent processing and safe retries</li><li><span>02</span> Event-driven architecture and delivery guarantees</li><li><span>03</span> API gateway design and stable contracts</li><li><span>04</span> Fault tolerance, resilience, and observability</li><li><span>05</span> Domain boundaries and maintainable backend architecture</li></ul></div>
     </section>
 
     <section class="contact-section" id="contact" aria-labelledby="contact-title">
-      <div><p class="section-kicker">06 / Contact</p><h2 id="contact-title">Let’s connect the dots.</h2><p class="contact-copy">For engineering conversations, collaboration, and professional opportunities, you can reach me here.</p></div>
+      <div><p class="section-kicker">07 / Contact</p><h2 id="contact-title">Let’s connect the dots.</h2><p class="contact-copy">For engineering conversations, collaboration, and professional opportunities, you can reach me here.</p></div>
       <div class="contact-links">
         <a class="contact-email" href="mailto:{{ site.author.email }}"><span class="contact-link-label"><svg class="contact-icon contact-icon-mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>Email <small>{{ site.author.email }}</small></span><span class="contact-link-arrow" aria-hidden="true">↗</span></a>
         <a href="https://github.com/{{ site.author.socials.github }}" target="_blank" rel="noopener noreferrer"><span class="contact-link-label"><svg class="contact-icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.02c-3.1.67-3.76-1.31-3.76-1.31-.51-1.29-1.24-1.63-1.24-1.63-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 .1.81 2.6 4.06 1.84.1-.72.4-1.2.72-1.48-2.48-.28-5.1-1.24-5.1-5.52 0-1.22.44-2.21 1.16-2.99-.12-.29-.5-1.42.11-2.95 0 0 .95-.3 3.05 1.14a10.6 10.6 0 0 1 5.56 0c2.12-1.44 3.06-1.14 3.06-1.14.61 1.53.23 2.66.12 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.62 5.23-5.11 5.51.4.35.76 1.02.76 2.07v3.07c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>GitHub</span><span class="contact-link-arrow" aria-hidden="true">↗</span></a>

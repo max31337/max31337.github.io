@@ -30,9 +30,15 @@ description: Professional summary, experience, skills, and selected projects for
     <div class="resume-section-label"><span>02 / Career</span><h2 id="resume-experience-title">Experience</h2></div>
     <div class="resume-section-content">
       <article class="resume-role">
-        <div class="resume-role-heading"><div><h3>Integration Engineer</h3><p>Inchcape</p></div><span class="resume-current">Current</span></div>
+        <div class="resume-role-heading"><div><h3>Integration Engineer</h3><p>Inchcape</p></div><span class="resume-current">Sep 2026 – Present</span></div>
         <p>Developing APIs and connecting enterprise systems across business workflows. The role brings together integration design, platform configuration, security, and the ongoing care needed to keep services communicating reliably.</p>
         <ul class="resume-focus-list"><li>API development and lifecycle management</li><li>Google Cloud and Apigee</li><li>Enterprise integration and workflow orchestration</li><li>API security and platform configuration</li></ul>
+      </article>
+      <article class="resume-role resume-role-previous">
+        <div class="resume-role-heading"><div><h3>Software Engineer Intern</h3><p>Quezon City Government · Quezon City Public Library</p></div><span>Sep 2025 – Mar 2026</span></div>
+        <p>Developed AIMS, a multi-branch asset and inventory management system for tracking library assets and supplies across branches.</p>
+        <p>Built request, approval, fulfillment, and transfer workflows with role-based access and audit history.</p>
+        <ul class="resume-focus-list"><li>Laravel / PHP</li><li>Livewire</li><li>Alpine.js</li><li>Tailwind CSS</li><li>MySQL</li></ul>
       </article>
     </div>
   </section>
@@ -76,13 +82,23 @@ description: Professional summary, experience, skills, and selected projects for
     </div>
   </section>
 
+  <section class="resume-section" aria-labelledby="resume-credentials-title">
+    <div class="resume-section-label"><span>05 / Credentials</span><h2 id="resume-credentials-title">Certificates &amp; credentials</h2></div>
+    <div class="resume-section-content resume-credentials">
+      <article class="resume-credential"><a href="https://www.credly.com/badges/9693017c-ead5-449a-9fe9-595ee12c786a/linked_in_profile" target="_blank" rel="noopener noreferrer">Develop and Secure APIs with Apigee X</a><p>Google · Apigee X Skill Badge · Sep 2026</p></article>
+      <article class="resume-credential"><a href="https://www.credly.com/badges/e3799278-e667-4ca8-a51d-5a046c9c85d3/linked_in_profile" target="_blank" rel="noopener noreferrer">Deploy and Manage Apigee X</a><p>Google · Apigee X Skill Badge · Oct 2026</p></article>
+      <article class="resume-credential"><a href="https://www.credly.com/badges/658372ee-9f50-4f84-aa24-5d74b9ad63a3/linked_in_profile" target="_blank" rel="noopener noreferrer">Introduction to Cybersecurity</a><p>Cisco · Jan 2026</p></article>
+      <article class="resume-credential"><a href="https://www.credly.com/badges/65561812-ad85-49b3-a6d8-4ce9a9b7f4bf/linked_in_profile" target="_blank" rel="noopener noreferrer">Network Defense</a><p>Cisco · Apr 2026</p></article>
+    </div>
+  </section>
+
   <section class="resume-section" aria-labelledby="resume-contact-title">
-    <div class="resume-section-label"><span>05 / Contact</span><h2 id="resume-contact-title">Get in touch</h2></div>
+    <div class="resume-section-label"><span>06 / Contact</span><h2 id="resume-contact-title">Get in touch</h2></div>
     <div class="resume-section-content resume-contact-card"><p>For engineering conversations, collaboration, and professional opportunities.</p><a class="resume-email" href="mailto:{{ site.author.email }}"><svg class="resume-button-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>{{ site.author.email }}</a></div>
   </section>
 
   <section id="request" class="resume-request" aria-labelledby="resume-request-title">
-    <div><p class="section-kicker">06 / Request</p><h2 id="resume-request-title">Need my full resume?</h2><p>Choose an email option and add a little context about the role or company.</p></div>
+    <div><p class="section-kicker">07 / Request</p><h2 id="resume-request-title">Need my full resume?</h2><p>Choose an email option and add a little context about the role or company.</p></div>
     {% capture subject %}Resume request — {{ site.title }}{% endcapture %}
     {% capture body %}Hi {{ site.author.name }},%0D%0A%0D%0AI'd like to request your latest resume.%0D%0A%0D%0AName:%0D%0ACompany:%0D%0ARole/Position:%0D%0AHow did you find my portfolio?:%0D%0A%0D%0AThanks!{% endcapture %}
     <div class="resume-request-actions">

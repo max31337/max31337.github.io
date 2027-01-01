@@ -4,7 +4,7 @@ description: Personal portfolio and blog. Projects, writings, and contact.
 # Production URL for GitHub Pages user/org site
 url: "https://max31337.github.io"
 # Project site base path
-baseurl: "/my-portfolio"
+baseurl: ""
 
 # Build settings
 markdown: kramdown

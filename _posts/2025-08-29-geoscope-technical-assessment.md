@@ -132,7 +132,6 @@ user3@example.com / password3
 
 ## Links
 - Live: https://test-react-program.vercel.app
-- Source: https://github.com/max31337/test-react-program
 - Project page: {{ '/projects/geoscope/' | relative_url }}
 
 This assessment emphasized pragmatic design under tight time constraints—shipping a coherent, extensible foundation instead of a thin prototype. Future iterations will focus on hardening, observability, and richer analytics.

@@ -1,40 +1,35 @@
 ---
 layout: default
 title: RSS
+description: Subscribe to the engineering journal with your favorite feed reader.
 permalink: /rss/
 ---
-
-<section class="space-y-6">
-  <header>
-    <h1 class="text-3xl font-semibold tracking-tight">RSS</h1>
-    <p class="text-muted-foreground">Subscribe to new posts from this site using any feed reader.</p>
+<section class="rss-page" aria-labelledby="rss-title">
+  <header class="rss-heading">
+    <p class="section-kicker">Journal tools / RSS</p>
+    <h1 id="rss-title">Engineering notes, <span>delivered.</span></h1>
+    <p>Follow new posts in a feed reader you already use. It only takes a moment to set up.</p>
   </header>
 
-  <article class="rounded-lg border border-border p-4 space-y-3">
-    <div>
-      <h2 class="font-medium mb-1">Feed URL</h2>
-      <p class="text-sm text-muted-foreground">Most readers accept either link below:</p>
-      <ul class="list-disc pl-5 text-sm text-muted-foreground space-y-1">
-        <li>
-          Relative: <a class="underline underline-offset-4" href="{{ '/feed.xml' | relative_url }}">{{ '/feed.xml' | relative_url }}</a>
-        </li>
-        <li>
-          Absolute: <code>{{ '/feed.xml' | absolute_url }}</code>
-        </li>
-      </ul>
-      <div class="mt-3">
-        <a class="inline-flex items-center gap-2 rounded-md border border-border px-3 py-1 text-sm hover:bg-secondary" href="{{ '/feed.xml' | relative_url }}">Open feed.xml</a>
-      </div>
+  <section class="rss-section rss-feed-panel" aria-labelledby="rss-feed-title">
+    <div class="rss-section-heading"><span>01</span><div><p class="section-kicker">Feed address</p><h2 id="rss-feed-title">Your subscription link</h2></div></div>
+    <div class="rss-feed-content">
+      <p>Copy this URL into your reader, or open the feed directly.</p>
+      <div class="rss-address"><code>{{ '/feed.xml' | absolute_url }}</code><a class="rss-open-feed" href="{{ '/feed.xml' | relative_url }}" aria-label="Open the RSS feed"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/><path d="M4 10a10 10 0 0 1 10 10M4 4a16 16 0 0 1 16 16"/></svg></a></div>
     </div>
+  </section>
 
-    <div>
-      <h2 class="font-medium mb-1">How to subscribe</h2>
-      <ol class="list-decimal pl-5 text-sm text-muted-foreground space-y-1">
-        <li>Copy the feed URL above.</li>
-        <li>Paste it into your RSS reader (e.g., Feedly, Inoreader, NetNewsWire).</li>
-        <li>That’s it — new posts will show up automatically.</li>
-      </ol>
-      <p class="mt-2 text-xs text-muted-foreground">Note: Opening the feed in a browser shows plain XML — that’s expected.</p>
-    </div>
-  </article>
+  <section class="rss-section rss-steps" aria-labelledby="rss-steps-title">
+    <div class="rss-section-heading"><span>02</span><div><p class="section-kicker">Setup</p><h2 id="rss-steps-title">Add it to your reader</h2></div></div>
+    <ol>
+      <li><span>01</span><p>Open your RSS reader.</p></li>
+      <li><span>02</span><p>Choose its option to add or follow a feed.</p></li>
+      <li><span>03</span><p>Paste the feed address above and save.</p></li>
+    </ol>
+  </section>
+
+  <section class="rss-section rss-reader-note" aria-labelledby="rss-reader-note-title">
+    <div class="rss-section-heading"><span>03</span><div><p class="section-kicker">A quick note</p><h2 id="rss-reader-note-title">What you’ll see</h2></div></div>
+    <p>Opening the feed in a browser displays XML. That is the feed format; your reader turns it into a clean list of posts and updates it when new notes are published.</p>
+  </section>
 </section>

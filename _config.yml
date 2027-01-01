@@ -1,10 +1,12 @@
 # Site settings
-title: Mark Anthony Navarro — Portfolio
-description: Personal portfolio and blog. Projects, writings, and contact.
+title: Mark Anthony Navarro
+tagline: Software Engineer · Backend & Integration Systems
+description: Mark Anthony Navarro is a software engineer focused on backend systems, APIs, and enterprise integration engineering.
+image: /assets/social-card.svg
 # Production URL for GitHub Pages user/org site
 url: "https://max31337.github.io"
-# Project site base path
-baseurl: "/my-portfolio"
+# User site is served from the domain root
+baseurl: ""
 
 # Build settings
 markdown: kramdown
@@ -33,6 +35,7 @@ defaults:
       path: ""
     values:
       layout: default
+      image: /assets/social-card.svg
 
 # Exclude
 exclude:
@@ -50,5 +53,5 @@ author:
   socials:
     github: max31337
     linkedin: markanthonynavarro
-  avatar: /assets/my-picture.webp
+  avatar: "https://avatars.githubusercontent.com/u/118058786?v=4"
 

@@ -188,7 +188,7 @@ description: Deterministic payroll computation engine using immutable snapshot t
   <!-- ─── Header ─── -->
   <header style="margin-bottom: 36px;">
     <div class="pay-section-label"><span class="dot"></span> CAMECO HRIS · Capstone</div>
-    <h1 style="font-size: 1.6rem; font-weight: 600; letter-spacing: -0.02em; margin: 0 0 10px; color: var(--color-text-primary, #1a1a1a);">
+    <h1 style="font-size: clamp(2rem, 5vw, 3.6rem); font-weight: 510; letter-spacing: -0.07em; line-height: 1.06; margin: 0 0 14px; color: var(--color-text-primary, #1a1a1a);">
       Payroll &amp; compliance engine
     </h1>
     <p class="pay-p" style="max-width: 560px; margin: 0;">

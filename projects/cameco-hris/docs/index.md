@@ -4,7 +4,7 @@ title: CAMECO HRIS Technical Specifications
 description: Architectural specifications, cryptographic ledger design, and engineering decisions.
 ---
 
-<section class="space-y-10">
+<section class="project-detail-page space-y-10">
 
   <!-- HEADER -->
   <header class="space-y-4">
@@ -33,9 +33,9 @@ description: Architectural specifications, cryptographic ledger design, and engi
     <article class="rounded-lg border border-border p-4">
       <h2 class="font-medium mb-3">Specification Structure</h2>
       <p class="text-sm text-muted-foreground mb-4">
-        These system specifications describe how CAMECO HRIS handles security constraints,
-        high-throughput RFID card taps, and Philippine labor law compliance through robust
-        Laravel application and database patterns.
+        These architecture specifications describe a design for CAMECO HRIS, covering
+        security constraints, RFID event processing, and Philippine payroll compliance
+        through Laravel application and database patterns.
       </p>
     </article>
 

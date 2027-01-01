@@ -1,0 +1,38 @@
+- name: C#
+  icon: csharp.svg
+- name: .NET
+  icon: dotnet.svg
+- name: JavaScript
+  icon: javascript.svg
+- name: Python
+  icon: python.svg
+- name: FastAPI
+  icon: fastapi.svg
+- name: PHP
+  icon: php.svg
+- name: Laravel
+  icon: laravel.svg
+- name: TypeScript
+  icon: typescript.svg
+- name: Express
+  icon: express.svg
+- name: Apigee
+  icon: apigee.svg
+- name: Application Integration
+  icon: applicationintegration.svg
+- name: Google Cloud Platform (GCP)
+  icon: googlecloud.svg
+- name: Cloud Run
+  icon: cloudrun.svg
+- name: PostgreSQL
+  icon: postgresql.svg
+- name: SQL Server
+  icon: microsoftsqlserver.svg
+- name: MySQL
+  icon: mysql.svg
+- name: Redis
+  icon: redis.svg
+- name: Docker
+  icon: docker.svg
+- name: GitHub Actions
+  icon: githubactions.svg

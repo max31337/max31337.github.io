@@ -10,7 +10,7 @@ links:
 status: Active
 ---
 
-<section class="space-y-10">
+<section class="project-detail-page space-y-10">
 
   <header class="space-y-4">
     <div>

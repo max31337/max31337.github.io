@@ -1,23 +1,22 @@
 ---
 layout: default
 title: GeoScope – IP Geolocation Dashboard
-description: Full‑stack IP intelligence dashboard (Next.js 14 + Express) with guest + auth flows, map visualization, Redis-backed history, secure cookie auth, and dark/light theming.
+description: IP intelligence dashboard (Next.js 14 + Express) with guest and authenticated lookup flows, map visualization, Redis-backed history, and HttpOnly cookie authentication.
 hero:
   image: /assets/projects/geoscope/dashboard.png
 links:
-  repo: https://github.com/max31337/test-react-program
   live: https://test-react-program.vercel.app
 status: Complete
 ---
 
-<section class="space-y-10">
+<section class="project-detail-page space-y-10">
   <header class="space-y-4">
     <div>
       <h1 class="text-3xl font-semibold tracking-tight">{{ page.title }}</h1>
       <p class="text-muted-foreground max-w-2xl">{{ page.description }}</p>
       <div class="mt-2 text-[11px] inline-flex items-center gap-2 rounded-md border border-border bg-secondary/50 px-2 py-1">
         <span class="size-2 rounded-full bg-emerald-500"></span>
-        <span>Deployed & stable</span>
+        <span>Deployed demo</span>
       </div>
     </div>
     <div class="flex flex-wrap items-center gap-2 text-[11px]">
@@ -32,7 +31,6 @@ status: Complete
     </div>
     <div class="flex gap-3 text-xs">
       <a class="rounded-md border border-border px-3 py-1 hover:bg-secondary" href="{{ page.links.live }}" target="_blank" rel="noopener">Live</a>
-      <a class="rounded-md border border-border px-3 py-1 hover:bg-secondary" href="{{ page.links.repo }}" target="_blank" rel="noopener">Source</a>
     </div>
   </header>
 
@@ -48,7 +46,7 @@ status: Complete
   <div class="grid gap-6 md:grid-cols-2">
     <article class="rounded-lg border border-border p-4">
       <h2 class="font-medium mb-2">Overview</h2>
-      <p class="text-sm text-muted-foreground">GeoScope is a production‑ready IP geolocation intelligence dashboard: guest lookups, authenticated history, map visualization, secure cookie auth (JWT in HttpOnly, SameSite=Strict), and dark/light theming – all deployed as a single Vercel project (monorepo style) combining API + UI.</p>
+      <p class="text-sm text-muted-foreground">GeoScope is an IP geolocation dashboard with guest lookup, authenticated history, map visualization, and dark/light theming. It combines a Next.js interface and Express API in one Vercel deployment, using an HttpOnly, SameSite=Strict cookie for authentication. The accompanying assessment write-up records security hardening work that remains, including password hashing and rate limiting.</p>
     </article>
     <article class="rounded-lg border border-border p-4">
       <h2 class="font-medium mb-2">Architecture</h2>

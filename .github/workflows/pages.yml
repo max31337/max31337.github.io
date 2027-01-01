@@ -36,7 +36,6 @@ jobs:
           npm ci || npm i
 
       - name: Build CSS with Tailwind
-        continue-on-error: true
         run: |
           npm run build:css
 

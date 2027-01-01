@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#FAFAF8"/>
+  <rect x="55" y="48" width="1090" height="534" stroke="#E5E5E1"/>
+  <g stroke="#272724" stroke-width="1" opacity=".13">
+    <path d="M850-90c-125 118-67 196 98 204 172 9 296 42 305 120 9 75-124 96-255 105-171 11-280 65-247 149 31 80 202 103 330 138 89 24 127 73 85 163"/>
+    <path d="M822-90c-131 121-67 211 101 220 178 9 314 39 319 114 5 69-128 81-257 93-178 16-296 78-256 161 38 78 209 113 330 148 73 21 104 73 61 163"/>
+    <path d="M794-90c-137 127-68 224 104 234 187 11 333 40 333 107 0 63-132 65-259 81-184 21-311 91-265 175 45 81 216 123 331 158 56 17 80 72 37 162"/>
+    <path d="M766-90c-145 132-68 238 107 248 197 11 351 37 348 98-3 55-135 48-261 68-189 30-326 102-274 188 51 84 223 132 332 168 39 13 56 71 13 160"/>
+    <path d="M738-90c-153 141-68 252 110 262 207 12 370 33 362 88-8 47-138 32-263 55-194 36-340 115-282 202 57 86 230 143 333 178 22 8 32 70-11 160"/>
+  </g>
+  <text x="94" y="111" fill="#171717" font-family="Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2.1">MARK ANTHONY NAVARRO</text>
+  <circle cx="97" cy="190" r="5" fill="#3159C8"/>
+  <text x="116" y="196" fill="#171717" font-family="Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1.7">SOFTWARE ENGINEER · BACKEND &amp; INTEGRATION SYSTEMS</text>
+  <text x="91" y="310" fill="#171717" font-family="Arial, sans-serif" font-size="62" font-weight="500" letter-spacing="-3">Engineering the systems</text>
+  <text x="91" y="382" fill="#73736F" font-family="Arial, sans-serif" font-size="62" font-weight="500" letter-spacing="-3">behind connected experiences.</text>
+  <path d="M94 475h97" stroke="#3159C8" stroke-width="2"/>
+  <text x="94" y="520" fill="#73736F" font-family="Arial, sans-serif" font-size="17" letter-spacing=".2">Backend services  /  APIs  /  Enterprise integration</text>
+</svg>

@@ -10,7 +10,7 @@ links:
 status: WIP
 ---
 
-<section class="space-y-10">
+<section class="project-detail-page space-y-10">
   <header class="space-y-4">
     <div>
       <h1 class="text-3xl font-semibold tracking-tight">{{ page.title }}</h1>
@@ -29,7 +29,6 @@ status: WIP
       <span class="rounded-full border border-border px-2 py-0.5 bg-secondary/40">Multi‑tenant</span>
     </div>
     <div class="flex gap-3 text-xs">
-      <a class="rounded-md border border-border px-3 py-1 hover:bg-secondary {% unless page.links.live %}pointer-events-none opacity-50{% endunless %}" href="{{ page.links.live }}">Live</a>
       <a class="rounded-md border border-border px-3 py-1 hover:bg-secondary" href="{{ page.links.repo }}" target="_blank" rel="noopener">Source</a>
     </div>
   </header>

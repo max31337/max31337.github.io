@@ -122,28 +122,40 @@ description: Mark Anthony Navarro is a software engineer focused on backend syst
       <p class="credentials-intro">Selected, verifiable training in API integration and security.</p>
       <div class="credentials-grid">
         <article class="credential-card">
-          <div class="credential-card-meta"><span>Google · Skill badge</span><time datetime="2026-09">Sep 2026</time></div>
-          <h3><a href="https://www.credly.com/badges/9693017c-ead5-449a-9fe9-595ee12c786a/linked_in_profile" target="_blank" rel="noopener noreferrer">Develop and Secure APIs with Apigee X</a></h3>
-          <p>API products, OAuth, service accounts, and integrations with Google Cloud services.</p>
-          <a class="credential-card-link" href="https://www.credly.com/badges/9693017c-ead5-449a-9fe9-595ee12c786a/linked_in_profile" target="_blank" rel="noopener noreferrer">View verified badge <span aria-hidden="true">↗</span></a>
+          <a class="credential-badge-image" href="https://www.credly.com/badges/9693017c-ead5-449a-9fe9-595ee12c786a/linked_in_profile" target="_blank" rel="noopener noreferrer" aria-label="View Develop and Secure APIs with Apigee X badge on Credly"><img src="{{ '/assets/credentials/apigee-develop-secure.png' | relative_url }}" alt="Develop and Secure APIs with Apigee X skill badge from Google Cloud" width="320" height="320" loading="lazy" decoding="async"></a>
+          <div class="credential-card-body">
+            <div class="credential-card-meta"><span>Google · Skill badge</span><time datetime="2026-09">Sep 2026</time></div>
+            <h3><a href="https://www.credly.com/badges/9693017c-ead5-449a-9fe9-595ee12c786a/linked_in_profile" target="_blank" rel="noopener noreferrer">Develop and Secure APIs with Apigee X</a></h3>
+            <p>API products, OAuth, service accounts, and integrations with Google Cloud services.</p>
+            <a class="credential-card-link" href="https://www.credly.com/badges/9693017c-ead5-449a-9fe9-595ee12c786a/linked_in_profile" target="_blank" rel="noopener noreferrer">View verified badge <span aria-hidden="true">↗</span></a>
+          </div>
         </article>
         <article class="credential-card">
-          <div class="credential-card-meta"><span>Google · Skill badge</span><time datetime="2026-10">Oct 2026</time></div>
-          <h3><a href="https://www.credly.com/badges/e3799278-e667-4ca8-a51d-5a046c9c85d3/linked_in_profile" target="_blank" rel="noopener noreferrer">Deploy and Manage Apigee X</a></h3>
-          <p>Apigee X architecture, Google Cloud provisioning, and API protection with Cloud Armor.</p>
-          <a class="credential-card-link" href="https://www.credly.com/badges/e3799278-e667-4ca8-a51d-5a046c9c85d3/linked_in_profile" target="_blank" rel="noopener noreferrer">View verified badge <span aria-hidden="true">↗</span></a>
+          <a class="credential-badge-image" href="https://www.credly.com/badges/e3799278-e667-4ca8-a51d-5a046c9c85d3/linked_in_profile" target="_blank" rel="noopener noreferrer" aria-label="View Deploy and Manage Apigee X badge on Credly"><img src="{{ '/assets/credentials/apigee-deploy-manage.png' | relative_url }}" alt="Deploy and Manage Apigee X skill badge from Google Cloud" width="320" height="320" loading="lazy" decoding="async"></a>
+          <div class="credential-card-body">
+            <div class="credential-card-meta"><span>Google · Skill badge</span><time datetime="2026-10">Oct 2026</time></div>
+            <h3><a href="https://www.credly.com/badges/e3799278-e667-4ca8-a51d-5a046c9c85d3/linked_in_profile" target="_blank" rel="noopener noreferrer">Deploy and Manage Apigee X</a></h3>
+            <p>Apigee X architecture, Google Cloud provisioning, and API protection with Cloud Armor.</p>
+            <a class="credential-card-link" href="https://www.credly.com/badges/e3799278-e667-4ca8-a51d-5a046c9c85d3/linked_in_profile" target="_blank" rel="noopener noreferrer">View verified badge <span aria-hidden="true">↗</span></a>
+          </div>
         </article>
         <article class="credential-card">
-          <div class="credential-card-meta"><span>Cisco · Course badge</span><time datetime="2026-01">Jan 2026</time></div>
-          <h3><a href="https://www.credly.com/badges/658372ee-9f50-4f84-aa24-5d74b9ad63a3/linked_in_profile" target="_blank" rel="noopener noreferrer">Introduction to Cybersecurity</a></h3>
-          <p>Foundational security concepts, common vulnerabilities, threat detection, and defense.</p>
-          <a class="credential-card-link" href="https://www.credly.com/badges/658372ee-9f50-4f84-aa24-5d74b9ad63a3/linked_in_profile" target="_blank" rel="noopener noreferrer">View verified badge <span aria-hidden="true">↗</span></a>
+          <a class="credential-badge-image" href="https://www.credly.com/badges/658372ee-9f50-4f84-aa24-5d74b9ad63a3/linked_in_profile" target="_blank" rel="noopener noreferrer" aria-label="View Introduction to Cybersecurity badge on Credly"><img src="{{ '/assets/credentials/cisco-cybersecurity.png' | relative_url }}" alt="Introduction to Cybersecurity verified badge from Cisco Networking Academy" width="320" height="320" loading="lazy" decoding="async"></a>
+          <div class="credential-card-body">
+            <div class="credential-card-meta"><span>Cisco · Course badge</span><time datetime="2026-01">Jan 2026</time></div>
+            <h3><a href="https://www.credly.com/badges/658372ee-9f50-4f84-aa24-5d74b9ad63a3/linked_in_profile" target="_blank" rel="noopener noreferrer">Introduction to Cybersecurity</a></h3>
+            <p>Foundational security concepts, common vulnerabilities, threat detection, and defense.</p>
+            <a class="credential-card-link" href="https://www.credly.com/badges/658372ee-9f50-4f84-aa24-5d74b9ad63a3/linked_in_profile" target="_blank" rel="noopener noreferrer">View verified badge <span aria-hidden="true">↗</span></a>
+          </div>
         </article>
         <article class="credential-card">
-          <div class="credential-card-meta"><span>Cisco · Course badge</span><time datetime="2026-04">Apr 2026</time></div>
-          <h3><a href="https://www.credly.com/badges/65561812-ad85-49b3-a6d8-4ce9a9b7f4bf/linked_in_profile" target="_blank" rel="noopener noreferrer">Network Defense</a></h3>
-          <p>Network monitoring and protection, including access control, firewalls, and cloud security.</p>
-          <a class="credential-card-link" href="https://www.credly.com/badges/65561812-ad85-49b3-a6d8-4ce9a9b7f4bf/linked_in_profile" target="_blank" rel="noopener noreferrer">View verified badge <span aria-hidden="true">↗</span></a>
+          <a class="credential-badge-image" href="https://www.credly.com/badges/65561812-ad85-49b3-a6d8-4ce9a9b7f4bf/linked_in_profile" target="_blank" rel="noopener noreferrer" aria-label="View Network Defense badge on Credly"><img src="{{ '/assets/credentials/cisco-network-defense.png' | relative_url }}" alt="Network Defense verified badge from Cisco Networking Academy" width="320" height="320" loading="lazy" decoding="async"></a>
+          <div class="credential-card-body">
+            <div class="credential-card-meta"><span>Cisco · Course badge</span><time datetime="2026-04">Apr 2026</time></div>
+            <h3><a href="https://www.credly.com/badges/65561812-ad85-49b3-a6d8-4ce9a9b7f4bf/linked_in_profile" target="_blank" rel="noopener noreferrer">Network Defense</a></h3>
+            <p>Network monitoring and protection, including access control, firewalls, and cloud security.</p>
+            <a class="credential-card-link" href="https://www.credly.com/badges/65561812-ad85-49b3-a6d8-4ce9a9b7f4bf/linked_in_profile" target="_blank" rel="noopener noreferrer">View verified badge <span aria-hidden="true">↗</span></a>
+          </div>
         </article>
       </div>
     </section>

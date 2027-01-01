@@ -194,7 +194,10 @@ img { display: block; max-width: 100%; }
 .experience-footnote a span { color: var(--blue); }
 .credentials-intro { max-width: 600px; margin: 31px 0 0 calc(100% * .64 + 30px); color: var(--ink-soft); font-size: 12px; line-height: 1.8; }
 .credentials-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 26px; margin-top: 33px; }
-.credential-card { display: flex; min-width: 0; min-height: 205px; flex-direction: column; padding: 18px 0 20px; border-top: 1px solid var(--line); }
+.credential-card { display: grid; min-width: 0; min-height: 205px; grid-template-columns: 120px minmax(0, 1fr); align-items: stretch; gap: 18px; padding: 18px 0 20px; border-top: 1px solid var(--line); }
+.credential-badge-image { display: block; width: 120px; aspect-ratio: 1; align-self: start; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.credential-badge-image img { width: 100%; height: 100%; object-fit: contain; }
+.credential-card-body { display: flex; min-width: 0; min-height: 166px; flex-direction: column; }
 .credential-card-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: var(--ink-soft); font-size: 9px; letter-spacing: .07em; text-transform: uppercase; }
 .credential-card-meta span { color: var(--blue); }
 .credential-card h3 { max-width: 460px; margin: 14px 0 8px; color: var(--ink); font-size: 18px; font-weight: 550; letter-spacing: -.035em; line-height: 1.35; }
@@ -531,7 +534,9 @@ img { display: block; max-width: 100%; }
   .experience-footnote { margin-left: 0; line-height: 1.8; }
   .credentials-intro { margin: 19px 0 0; font-size: 11px; }
   .credentials-grid { grid-template-columns: 1fr; gap: 0; margin-top: 24px; }
-  .credential-card { min-height: 0; padding: 16px 0 18px; }
+  .credential-card { min-height: 0; grid-template-columns: 96px minmax(0, 1fr); gap: 14px; padding: 16px 0 18px; }
+  .credential-badge-image { width: 96px; }
+  .credential-card-body { min-height: 0; }
   .credential-card h3 { margin-top: 11px; font-size: 17px; }
   .credential-card-link { margin-top: 0; padding-top: 12px; }
   .section-heading-wide { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 14px; }

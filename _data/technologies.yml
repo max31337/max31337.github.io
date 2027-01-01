@@ -2,14 +2,14 @@
   icon: csharp.svg
 - name: .NET
   icon: dotnet.svg
-- name: Python
-  icon: python.svg
-- name: FastAPI
-  icon: fastapi.svg
 - name: PHP
   icon: php.svg
 - name: Laravel
   icon: laravel.svg
+- name: Python
+  icon: python.svg
+- name: FastAPI
+  icon: fastapi.svg
 - name: TypeScript
   icon: typescript.svg
 - name: Express

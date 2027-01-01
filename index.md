@@ -100,8 +100,8 @@ description: Mark Anthony Navarro is a software engineer focused on backend syst
           </div>
         </div>
         <div class="expertise-list">
-          <article class="expertise-row"><h3>Backend development</h3><p>C# · .NET / ASP.NET Core · Python / FastAPI · PHP / Laravel · JavaScript / TypeScript / Express</p></article>
-          <article class="expertise-row"><h3>Integration &amp; APIs</h3><p>REST APIs · Apigee · Application Integration · Google Cloud Platform (GCP) · Cloud Run · Authentication · API security · System integration</p></article>
+          <article class="expertise-row"><h3>Backend development</h3><p>C# · .NET / ASP.NET Core · PHP / Laravel · Python / FastAPI · JavaScript / TypeScript / Express</p></article>
+          <article class="expertise-row"><h3>Integration &amp; APIs</h3><p>REST APIs · Google Cloud Platform (GCP) · Apigee · Cloud Run · Application Integration · Authentication · API security · System integration</p></article>
           <article class="expertise-row"><h3>Distributed application patterns</h3><p>Asynchronous processing · Redis queues · WebSockets · Event-driven design · Serverless deployment</p></article>
           <article class="expertise-row"><h3>Data &amp; delivery</h3><p>PostgreSQL · SQL Server · MySQL · Redis · Docker · GitHub Actions</p></article>
         </div>

@@ -205,6 +205,7 @@ img { display: block; max-width: 100%; }
 .credential-card-link:hover { color: var(--blue); }
 .section-heading-wide { align-items: end; }
 .section-heading-wide .text-link { justify-self: end; margin-bottom: 5px; }
+.credentials-heading .credentials-all-link { justify-self: end; margin-bottom: 5px; white-space: nowrap; }
 .text-link { color: var(--ink); font-size: 11px; }
 .text-link span, .project-links span { margin-left: 6px; color: var(--blue); }
 .text-link:hover, .project-links a:hover { color: var(--blue); }
@@ -536,6 +537,7 @@ img { display: block; max-width: 100%; }
   .section-heading-wide { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 14px; }
   .section-heading-wide > div { grid-column: 1 / -1; }
   .section-heading-wide .text-link { grid-column: 1 / -1; justify-self: start; margin: 0; }
+  .credentials-heading .credentials-all-link { grid-column: 1 / -1; justify-self: start; width: auto; margin: 0; }
   .project-grid { grid-template-columns: 1fr; gap: 34px; margin-top: 31px; }
   .project-card-featured { grid-column: auto; grid-template-columns: 1fr; gap: 0; padding-bottom: 34px; }
   .project-card-featured .project-copy { padding-top: 18px; }

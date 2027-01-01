@@ -118,7 +118,7 @@ description: Mark Anthony Navarro is a software engineer focused on backend syst
     </section>
 
     <section class="content-section credentials-section" id="credentials" aria-labelledby="credentials-title">
-      <div class="section-heading"><p class="section-kicker">05 / Certificates &amp; credentials</p><h2 id="credentials-title">Learning that supports <span>connected systems.</span></h2></div>
+      <div class="section-heading section-heading-wide credentials-heading"><div><p class="section-kicker">05 / Certificates &amp; credentials</p><h2 id="credentials-title">Learning that supports <span>connected systems.</span></h2></div><a class="button button-quiet credentials-all-link" href="https://www.linkedin.com/in/markanthonynavarro/details/certifications/" target="_blank" rel="noopener noreferrer">View all credentials <span aria-hidden="true">↗</span></a></div>
       <p class="credentials-intro">Selected, verifiable training in API integration and security.</p>
       <div class="credentials-grid">
         <article class="credential-card">

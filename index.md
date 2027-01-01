@@ -48,7 +48,7 @@ description: Mark Anthony Navarro is a software engineer focused on backend syst
         <div class="experience-main">
           <div class="experience-title-row"><h3>Integration Engineer</h3><span>Inchcape</span></div>
           <p>Developing APIs and connecting enterprise systems across business workflows. The role brings together integration design, platform configuration, security, and the ongoing care needed to keep services communicating reliably.</p>
-          <ul class="experience-focus" aria-label="Areas of focus"><li>API development</li><li>Google Cloud</li><li>Apigee</li><li>Enterprise integration</li><li>API security and lifecycle</li><li>Workflow orchestration</li></ul>
+          <ul class="experience-focus" aria-label="Areas of focus"><li>API development</li><li>Google Cloud Platform</li><li>Apigee</li><li>Cloud Run</li><li>Application Integration</li><li>Enterprise integration</li><li>API security and lifecycle</li><li>Workflow orchestration</li><li>Event-driven architecture</li><li>Distributed systems</li><li>System interoperability</li><li>Integration reliability</li></ul>
         </div>
       </article>
       <p class="experience-footnote">I keep project and technical notes in the <a href="{{ '/blog/' | relative_url }}">engineering journal <span aria-hidden="true">↗</span></a>.</p>
